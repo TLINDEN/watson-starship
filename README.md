@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This software is now being maintained on [Codeberg](https://codeberg.org/scip/watson-starship/).
+
 # watson-starship
 
 A simple plugin for [Starship](https://github.com/starship/starship),
